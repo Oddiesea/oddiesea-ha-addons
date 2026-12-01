@@ -8,13 +8,11 @@ arch:
   - amd64
 init: false
 startup: services
-boot: auto
 hassio_api: true
 uart: true
 usb: true
 udev: true
 host_dbus: true
-host_network: false
 privileged:
   - NET_ADMIN
   - NET_RAW
